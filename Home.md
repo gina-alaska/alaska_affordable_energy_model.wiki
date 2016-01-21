@@ -14,8 +14,10 @@ Currently the AAEM code for the model and the input data are in private GitHub r
 
 For proper workstation setup we recommend having the Model (code, data, python, python dependancies), GitHub Desktop, and Atom text editor.
 
-### The model:
+* [[Model Install for Windows]] - via a windows package
+* [[Model Install for Mac/Linux]] - via command line tools
 
-* [[Model Install for Windows]]
-* [[Model Install for Mac/Linux]]
+## Next Steps
+
+* [[Initial Model Setup]]
 
