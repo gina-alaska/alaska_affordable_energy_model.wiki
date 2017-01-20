@@ -20,4 +20,5 @@ For proper workstation setup we recommend having the Model (code, data, python, 
 ## Next Steps
 
 * [[Initial Model Setup]]
+* [[CLI Documentation]]
 
