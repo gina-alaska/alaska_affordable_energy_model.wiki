@@ -1,6 +1,6 @@
 # Alaska Affordable Energy Model wiki!
 
-This is a place for our quick guides and how-tos for the basics of setting up and using the model.
+This is a place for our quick guides and how-tos for the basics of setting up and using the model. For more documentation see http://model-docs.akenergyinventory.org
 
 This is targeted towards those that are interested in joining in the development of the model, scenario building around the model, or just generally interested to see how to run it and how it behaves.
 
