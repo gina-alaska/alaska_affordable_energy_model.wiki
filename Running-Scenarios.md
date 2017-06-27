@@ -1,1 +1,3 @@
-Senarios can be created using script files and scalers see: http://model-docs.akenergyinventory.org/scripts.html
+Senarios can be created using script files and scalers.
+
+See: http://model-docs.akenergyinventory.org/scripts.html
