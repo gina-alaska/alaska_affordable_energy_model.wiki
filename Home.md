@@ -8,7 +8,6 @@ Currently the AAEM code for the model and the input data are in private GitHub r
 
 * [https://github.com/gina-alaska/alaska_affordable_energy_model](https://github.com/gina-alaska/alaska_affordable_energy_model)
 * [https://github.com/gina-alaska/alaska_affordable_energy_model-data]()
-* *Note: Need to be logged in to an authorized GitHub account to see those websites*
 
 ## Setting up a workstation to run the model.
 
