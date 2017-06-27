@@ -143,4 +143,4 @@ This will set up the model and add run it:
 
     aaem setup <path to setup location> <path to data repo>
 
-See :ref:`CLI` documentation from more information on the aaem command line interface commands including the setup command.
+See [[CLI Documentation]] documentation from more information on the aaem command line interface commands including the setup command.
