@@ -16,7 +16,6 @@ For proper workstation setup we recommend having the Model (code, data, python, 
 * [[Model Install for Mac/Linux/Windows]] - via command line tools
 * [[Model Install for Windows]] - via a windows package
 
-## Next Steps
+## Additional Steps
 
-* [[Initial Model Setup]]
 * [[CLI Documentation]]
