@@ -1,6 +1,6 @@
 ## The AAEM model (via Windows installer)
 
-Those wanting to run the model on their local environment have the option of a Windows installer that provides Python, the python dependencies, and a snapshot of the model and the data.
+Those wanting to run the model on their local environment need to have the Python, the python dependencies, and a copy of the model and the model data.
 
 * _TODO: Insert download link for the windows installer package_
 
