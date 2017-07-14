@@ -2,7 +2,7 @@
 
 Those wanting to run the model on their local environment need to have the Python, the python dependencies, and a copy of the model and the model data.
 
-* _TODO: Insert download link for the windows installer package_
+* https://s3-us-west-2.amazonaws.com/aaem-packages/aaem-1.0.0-x64.msi
 
 The desktop shortcut sets up the environment to have Python, dependencies, 
 
