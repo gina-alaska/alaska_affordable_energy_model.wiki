@@ -14,8 +14,9 @@ setup environment to have python, the model, and the model environment configure
 ### running the AAEM for the first time
 
 * launch the Alaska Affordable Energy Model utility 
-* In the prompt that opens type aaem setup ./ c:\aaem\aaem\data
-* when the command is finished a folder with the results m1.0.0_d1.0.0 will be in the c:\Users\USER\Documents\aaem\ directory (Note: version #s may be different)
+* In the prompt that opens type `aaem refresh ./ c:\aaem\aaem\data`
+* when that is finished `aaem run m1.0.0_d1.0.0`
+* when the commands are finished a folder with the results m1.0.0_d1.0.0 will be in the c:\Users\USER\Documents\aaem\ directory (Note: version #s may be different)
 
 
 ### [GitHub Desktop](https://desktop.github.com/)
