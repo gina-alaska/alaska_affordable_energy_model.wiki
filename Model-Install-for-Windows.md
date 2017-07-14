@@ -11,6 +11,13 @@ Ensure there is a Workspace directory in the users’ documents directory
 c:\Users\USER\Documents\aaem\
 setup environment to have python, the model, and the model environment configured to allow a user to interact with the command line interface of the model.
 
+### running the AAEM for the first time
+
+* launch the Alaska Affordable Energy Model utility 
+* In the prompt that opens type aaem setup ./ c:\aaem\aaem\data
+* when the command is finished a folder with the results m1.0.0_d1.0.0 will be in the c:\Users\USER\Documents\aaem\ directory (Note: version #s may be different)
+
+
 ### [GitHub Desktop](https://desktop.github.com/)
 
 The AAEM Installer gives you a snapshot in time of the model and data.  To keep updated and possibly contribute it will be handy to have a copy of GitHub and add the code repo and data repo to that GitHub.
